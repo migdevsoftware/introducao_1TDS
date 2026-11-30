@@ -70,3 +70,22 @@ aleatória, e utilizar as condições if, elif e else para verificar quem ganhou
 
 
 >>>>>>> 1a8b33e (Coemntário sobre o exercício 15)
+
+
+#O código contém variáveis, listas, loops, estruturas condicionais, entradas do usuário, números aleatórios e registro de pontuação.
+
+#Então, a primeira linha instrui o script a obter um módulo aleatório; isso é necessário para que ele possa escolher entre pedra, papel e tesoura.
+
+#As linhas 3 e 4 registram a pontuação do usuário e do computador; inicialmente, ambos começam com 0 e, sempre que alguém vence, a pontuação aumenta em 1.
+
+#A linha 6 apresenta as opções: pedra, tesoura, papel.
+
+#Nas linhas 8 a 16, a estrutura `while True` cria um loop infinito; em seguida, `escolha_user` registra a entrada do usuário. Se `escolha_user == 'q'`, o comando `break` é #executado, indicando que o usuário forneceu uma entrada para encerrar o jogo.
+
+#Depois, na linha 19, o computador escolhe aleatoriamente um valor entre 0 e 2, permite que a entrada seja feita e, em seguida, verifica se ambos os jogadores escolheram a #mesma coisa.
+
+#Em seguida, nas linhas 23 a 39, após a verificação, o programa indica se o computador ou o usuário venceu.
+
+#nas linhas 41-42, é exibida a pontuação de cada jogador
+
+#Nas linhas 44 e 51, é feito um cálculo para determinar o vencedor; em seguida, o programa exibe quem ganhou (o computador ou o usuário), informa se houve vitória, derrota ou empate e, por fim, despede-se.
